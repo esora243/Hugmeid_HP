@@ -104,6 +104,37 @@
   .news-preview-item .np-title { font-family: var(--font-serif); font-size: 15px; font-weight: 600; color: var(--navy-900); margin: 0; line-height: 1.6; }
   .news-preview-item .np-ex { font-size: 12.5px; color: var(--ink-500); margin: 4px 0 0; line-height: 1.7; }
   @media (max-width: 720px) { .news-preview-item { grid-template-columns: 1fr; gap: 8px; padding: 18px 20px; } .news-preview-item .np-cat { justify-self: start; } }
+
+  /* ============ Visual polish ============ */
+  .hero-visual img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 20px; box-shadow: 0 30px 60px -30px rgba(10,37,64,.35); }
+  .hero-ctas { flex-wrap: wrap; }
+  .btn-primary, .btn-ghost { display: inline-block; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 24px -12px rgba(10,37,64,.5); }
+  .story-card { border-radius: 16px; transition: transform .3s ease, box-shadow .3s ease; }
+  .story-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -24px rgba(10,37,64,.3); }
+  .story-card h3 { font-family: var(--font-serif); color: var(--navy-900); font-size: clamp(18px, 2vw, 22px); margin: 0 0 20px; line-height: 1.5; }
+  .story-map { border-radius: 12px; }
+  .story-connector { display: flex; align-items: center; }
+  .service { border-radius: 16px; overflow: hidden; transition: transform .3s ease, box-shadow .3s ease; }
+  .service:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -24px rgba(10,37,64,.3); }
+  .service-visual img { transition: transform .5s ease; }
+  .service:hover .service-visual img { transform: scale(1.04); }
+  .service-body h4 { font-family: var(--font-serif); font-size: 18px; color: var(--navy-900); margin: 0; line-height: 1.5; }
+  .news-preview-list { border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
+  .form { border-radius: 16px; }
+  .form input, .form textarea, .form select { border-radius: 8px; font: inherit; }
+  .form label { display: block; font-size: 13px; color: var(--ink-700); margin-bottom: 8px; }
+  .form textarea { min-height: 140px; resize: vertical; }
+  .form button { border-radius: 999px; font-size: 15px; cursor: pointer; }
+  .form button:hover { background: var(--navy-800); }
+  .footer { padding: 72px 0 40px; }
+  .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 32px; }
+  .footer-brand { font-family: var(--font-serif); font-size: 18px; color: var(--paper); margin-bottom: 12px; }
+  .footer-editor { font-size: 13px; line-height: 1.85; }
+  .footer-editor span { color: rgba(250,250,247,0.5); margin-right: 8px; }
+  .footer-copy { width: 100%; margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(250,250,247,0.15); font-family: var(--font-mono); font-size: 12px; letter-spacing: .05em; }
+  section { scroll-margin-top: 80px; }
+  @media (max-width: 720px) { .hero-visual img { aspect-ratio: 16/10; } .sec-head { margin-bottom: 48px; } }
 </style>
 </head>
 <body>
@@ -245,7 +276,13 @@
 </section>
 
 <footer class="footer">
-  <div class="wrap">© 2026 HUG-MADE Inc.</div>
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-brand">株式会社はぐめいど</div>
+      <p class="footer-editor"><span>編集責任者</span>伏見</p>
+    </div>
+    <div class="footer-copy">© 2026 HUG-MADE Inc. All rights reserved.</div>
+  </div>
 </footer>
 
 <script src="news-data.js"></script>
